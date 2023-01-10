@@ -1,6 +1,6 @@
 endpoint: wss://acala-rpc.dwellir.com
 mock-signature-host: true
-block: 2244000
+block: 2694000
 db: ./db.sqlite
 # wasm-override: acala-2101.wasm
 
