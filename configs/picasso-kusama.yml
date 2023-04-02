@@ -13,4 +13,4 @@ import-storage:
         -
           - 5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY
         - data:
-            free: 1000000000000000
+            free: "100000000000000000000000"
