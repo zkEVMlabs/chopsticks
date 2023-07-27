@@ -2,7 +2,6 @@ endpoint: wss://astar.api.onfinality.io/public-ws
 mock-signature-host: true
 block: ${env.ASTAR_BLOCK_NUMBER}
 db: ./db.sqlite
-# wasm-override: astar-58.wasm
 
 import-storage:
   Sudo:
