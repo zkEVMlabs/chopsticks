@@ -12,7 +12,7 @@
 		"build:types": "tsc -p tsconfig.json --emitDeclarationOnly --outDir dist/types"
 	},
 	"dependencies": {
-		"@acala-network/chopsticks": "workspace:*"
+		"@acala-network/chopsticks-utils": "workspace:*"
 	},
 	"peerDependencies": {
 		"vitest": "^0.34.0"
